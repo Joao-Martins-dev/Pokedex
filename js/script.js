@@ -35,7 +35,7 @@ const renderPokemon = async (pokemon) => {
     } else {
         pokemonImg.style.display = 'block'
         pokemonImg.src = './images/missigno.gif';
-        pokemonName.innerHTML = 'Missigno';
+        pokemonName.innerHTML = 'MissigNo';
         pokemonId.innerHTML = 'X';
         input.value = '';
     }
